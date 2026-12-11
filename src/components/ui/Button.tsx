@@ -6,13 +6,13 @@ type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
 
 const buttonStyles = {
   primary:
-    "bg-ink text-bg hover:bg-brand hover:text-ink focus-visible:outline-ink",
+    "bg-ink text-bg hover:bg-brand hover:text-bg focus-visible:outline-ink",
   secondary:
     "border border-border-strong bg-transparent text-ink hover:bg-ink/5 focus-visible:outline-ink",
   brand:
-    "bg-brand-strong text-bg hover:bg-brand hover:text-ink focus-visible:outline-ink",
+    "bg-brand text-bg hover:bg-brand-strong hover:text-bg focus-visible:outline-ink",
   lime:
-    "bg-lime text-ink hover:bg-brand hover:text-ink focus-visible:outline-ink",
+    "bg-lime text-ink hover:bg-brand hover:text-bg focus-visible:outline-ink",
 } as const;
 
 export function Button({

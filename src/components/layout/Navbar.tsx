@@ -337,8 +337,8 @@ export function Navbar() {
               onClick={() => setEnquiryOpen(true)}
               className={`ml-4 inline-flex min-h-11 items-center justify-center rounded-full px-5 py-2 text-base font-semibold transition-colors focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ink ${
                 transparentOverHero
-                  ? "bg-lime text-ink hover:bg-brand"
-                  : "bg-ink text-bg hover:bg-brand hover:text-ink"
+                  ? "bg-lime text-ink hover:bg-brand hover:text-bg"
+                  : "bg-brand text-bg hover:bg-brand-strong hover:text-bg"
               }`}
             >
               Plan Your Event

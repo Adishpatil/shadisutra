@@ -21,8 +21,6 @@ const categories: { label: string; value: GalleryCategory }[] = [
   { label: "Functions", value: "functions" },
 ];
 
-const imageRatios = ["aspect-[4/5]", "aspect-[4/3]", "aspect-square"];
-
 export function GalleryView({ initialImages, availableImages }: GalleryViewProps) {
   useReveal();
   const [activeCategory, setActiveCategory] = useState<GalleryCategory>("all");
@@ -103,18 +101,18 @@ export function GalleryView({ initialImages, availableImages }: GalleryViewProps
           No photos are available in this category.
         </p>
       ) : (
-        <div className="gallery-masonry">
+        <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
           {filteredImages.map((image, index) => (
             <button
               key={`${image.src}-${index}`}
               type="button"
               onClick={() => setLightboxIndex(index)}
-              className="gallery-masonry-item group mb-4 block w-full break-inside-avoid overflow-hidden rounded-[24px] bg-surface text-left focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ink sm:mb-5"
+              className="group flex min-w-0 flex-col overflow-hidden rounded-[24px] border border-border bg-surface text-left focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ink"
               aria-label={`Open photo: ${image.alt}`}
               data-reveal={index % 2 === 0 ? "left" : "right"}
               data-delay={(index % 3) + 1}
             >
-              <div className={`relative overflow-hidden ${imageRatios[index % imageRatios.length]}`}>
+              <div className="relative aspect-[4/5] w-full overflow-hidden">
                 <PlaceholderImage
                   src={image.src}
                   alt={image.alt}

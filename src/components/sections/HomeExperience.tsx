@@ -356,13 +356,8 @@ export function HomeExperience({
         className="home-intro-section overflow-hidden px-5 py-12 sm:px-8 sm:py-20 lg:px-10"
         aria-label="Event planning services"
       >
-        <div className="mx-auto grid max-w-7xl grid-cols-2 items-center gap-4 sm:grid-cols-6 sm:gap-6 lg:grid-cols-12">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
           {introImages.map((image, index) => {
-            const ratios = [
-              "col-span-1 aspect-[3/4] sm:col-span-3 lg:col-span-4 lg:aspect-[3/4]",
-              "col-span-1 col-start-2 mt-10 aspect-square sm:col-span-3 sm:mt-8 lg:col-span-3 lg:mt-12 lg:aspect-square",
-              "col-span-2 -mt-2 aspect-[4/3] sm:col-span-4 sm:col-start-2 sm:-mt-7 lg:col-span-4 lg:col-start-8 lg:-mt-20 lg:aspect-[4/3]",
-            ];
             const captions: Record<string, string> = {
               weddings: "Planning",
               birthdays: "Decor & Lighting",
@@ -372,7 +367,7 @@ export function HomeExperience({
             return (
               <article
                 key={image.src}
-                className={`relative min-w-0 overflow-hidden rounded-[24px] ${ratios[index]}`}
+                className="relative aspect-[4/5] min-w-0 overflow-hidden rounded-[24px] border border-border"
                 data-reveal={index === 1 ? "right" : index === 2 ? "left" : "up"}
                 data-delay={index + 1}
               >
@@ -416,7 +411,7 @@ export function HomeExperience({
                 <span className="lime-highlight">functions.</span>
               </h2>
             </div>
-            <div className="-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-3 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-3">
+            <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
               {events.map((event) => {
                 const image = homeEventImages.find(
                   (candidate) => candidate.category === event.category
@@ -426,7 +421,7 @@ export function HomeExperience({
                 return (
                   <Card
                     key={event.key}
-                    className="event-card w-[86%] shrink-0 snap-center sm:w-auto"
+                    className="event-card min-w-0"
                   >
                     <button
                       type="button"
@@ -452,7 +447,7 @@ export function HomeExperience({
                           </div>
                         )}
                       </div>
-                      <span className="flex min-h-14 items-center justify-between gap-4 px-5 text-2xl font-semibold text-ink">
+                      <span className="flex min-h-14 items-center justify-between gap-2 px-3.5 text-lg font-semibold text-ink sm:gap-4 sm:px-5 sm:text-2xl">
                         {event.title}
                         <svg
                           aria-hidden="true"
@@ -495,17 +490,13 @@ export function HomeExperience({
               See all
             </Link>
           </div>
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5">
+          <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
             {visibleGalleryImages.slice(0, 6).map((image, index) => (
               <button
                 key={image.src}
                 type="button"
                 onClick={() => setActivePhoto(index)}
-                className={`group relative block min-w-0 overflow-hidden rounded-[24px] border border-border bg-border/50 text-left focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ink ${
-                  index === 0 || index === 5
-                    ? "col-span-2 aspect-[16/10] sm:col-span-2"
-                    : "aspect-[4/5]"
-                }`}
+                className="group relative block aspect-[4/5] min-w-0 overflow-hidden rounded-[24px] border border-border bg-border/50 text-left focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ink"
                 aria-label={`Open photo: ${image.alt}`}
                 data-reveal={index % 2 === 0 ? "left" : "right"}
                 data-delay={(index % 3) + 1}
