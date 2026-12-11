@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { StickyContactButtons } from "@/components/layout/StickyContactButtons";
+import { ReactiveBackground } from "@/components/ui/ReactiveBackground";
 import { useReveal } from "@/components/ui/useReveal";
 
 export function SiteShell({
@@ -99,6 +100,7 @@ export function SiteShell({
         Skip to content
       </a>
 
+      <ReactiveBackground />
       <Navbar />
 
       <main id="main-content" className="flex-1">

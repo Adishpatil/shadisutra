@@ -1,7 +1,7 @@
 export const site = {
   name: "Shadi Sutra",
   tagline: "Where every celebration is woven with care.",
-  brandColor: "#F42902",
+  brandColor: "#1B2A4A",
   phone: "+91-7249078353",
   whatsapp: "+91-7249078353",
   email: "shadisutra@gmail.com",
