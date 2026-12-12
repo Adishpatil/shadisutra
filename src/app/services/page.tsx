@@ -72,13 +72,13 @@ export default function ServicesPage() {
     <div className="page-shell">
       <Section
         tone="soft"
-        className="relative overflow-hidden px-5 pb-14 pt-32 sm:px-8 sm:pb-20 lg:px-10"
+        className="relative overflow-hidden px-5 pb-8 pt-24 sm:px-8 sm:pb-12 sm:pt-28 lg:px-10"
         aria-labelledby="services-heading"
       >
         <div className="mx-auto max-w-7xl">
           <h1
             id="services-heading"
-            className="max-w-[12ch] break-words text-[clamp(3rem,9vw,7rem)] font-semibold leading-[0.92] tracking-[-0.045em]"
+            className="max-w-[16ch] break-words text-[clamp(2rem,4.5vw,3.25rem)] font-semibold leading-[1.08] tracking-[-0.03em]"
           >
             <span className="lime-highlight">Services</span>
           </h1>
@@ -97,14 +97,14 @@ export default function ServicesPage() {
           <Section
             key={service.slug}
             tone={service.tone}
-            className="service-band px-5 py-12 sm:px-8 sm:py-16 lg:px-10"
+            className="service-band px-5 py-8 sm:px-8 sm:py-12 lg:px-10"
             aria-labelledby={`service-${service.slug}-heading`}
           >
             <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-12 lg:gap-10">
               <div className="lg:col-span-3">
                 <h2
                   id={`service-${service.slug}-heading`}
-                  className={`text-[clamp(2rem,4vw,3.5rem)] font-semibold leading-tight ${
+                  className={`text-[clamp(1.5rem,3vw,2.25rem)] font-semibold leading-[1.18] ${
                     onDark ? "text-bg" : "text-ink"
                   }`}
                 >

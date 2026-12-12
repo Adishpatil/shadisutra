@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { connection } from "next/server";
 import { headers } from "next/headers";
+import Script from "next/script";
 import { Bricolage_Grotesque, Fraunces, Inter } from "next/font/google";
 import { site } from "@/config/site";
 import { getCanonicalUrl, localBusinessJsonLd } from "@/config/seo";
@@ -84,6 +85,16 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       className={`${bricolage.variable} ${inter.variable} ${fraunces.variable} h-full antialiased`}
     >
       <body className="min-h-[100dvh] flex flex-col bg-bg text-ink font-body">
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-5QL7M7CK"
+          strategy="afterInteractive"
+          nonce={nonce}
+        />
+        <Script id="gtm-datalayer" strategy="afterInteractive" nonce={nonce}>
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
         {businessJsonLd && (
           <script
             type="application/ld+json"

@@ -32,7 +32,7 @@ Visitors enquire about an event. Wedding guests use a QR code to view its schedu
 ## Brand Commitments
 
 - The name is Shadi Sutra.
-- Keep the confirmed palette: `--bg #FDFDFF`, `--ink #16120E`, `--brand #F42902`, `--brand-strong #D92300`, `--brand-soft #FFE9E4`, and `--lime #C6F51C`.
+- Keep the confirmed palette: Royal Navy `--brand #1B2A4A`, Gold accent `--lime #C9A227` (for small decorative lines and icons only, never body text on ivory), Ivory background `--bg #FBF8F1`, Ink `--ink #14161F`, and Soft panel `--brand-soft #ECE5D3`.
 - Decorative line art uses one consistent single-weight stroke style, without fills, shading, or gradients.
 - Do not use script or handwritten fonts, emoji, sparkle icons, icon-in-circle cards, glassmorphism, fake stats, or repeated photos.
 

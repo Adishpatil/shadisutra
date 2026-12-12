@@ -20,13 +20,13 @@ export default function GalleryPage() {
     <div className="page-shell">
       <Section
         tone="soft"
-        className="px-5 pb-10 pt-32 sm:px-8 sm:pb-12 lg:px-10"
+        className="px-5 pb-6 pt-24 sm:px-8 sm:pb-8 sm:pt-28 lg:px-10"
         aria-labelledby="gallery-heading"
       >
         <div className="mx-auto max-w-7xl">
           <h1
             id="gallery-heading"
-            className="break-words text-[clamp(2.75rem,7vw,5.5rem)] font-semibold leading-[0.98] tracking-[-0.045em]"
+            className="break-words text-[clamp(1.875rem,4vw,3rem)] font-semibold leading-[1.1] tracking-[-0.03em]"
           >
             <span className="lime-highlight">Our Work</span>
           </h1>
@@ -36,7 +36,7 @@ export default function GalleryPage() {
         </div>
       </Section>
 
-      <Section tone="white" className="px-5 pb-20 pt-10 sm:px-8 lg:px-10">
+      <Section tone="white" className="px-5 pb-12 pt-6 sm:px-8 sm:pt-8 lg:px-10">
         <div className="mx-auto max-w-7xl">
           <GalleryView
             initialImages={visibleImages}
