@@ -25,14 +25,14 @@ export default function AboutPage() {
     <div className="page-shell">
       <Section
         tone="soft"
-        className="relative overflow-hidden px-5 pb-12 pt-12 sm:px-8 sm:pb-16 sm:pt-16 lg:px-10 lg:pb-20 lg:pt-24"
+        className="relative overflow-hidden px-5 pb-8 pt-10 sm:px-8 sm:pb-12 sm:pt-12 lg:px-10 lg:pb-14 lg:pt-16"
         aria-labelledby="about-heading"
       >
         <div className="mx-auto grid max-w-7xl items-start gap-8 lg:grid-cols-12 lg:gap-14">
           <div className="relative z-10 lg:col-span-7">
             <h1
               id="about-heading"
-              className="max-w-[12ch] break-words text-[clamp(3rem,9vw,7rem)] font-semibold leading-[0.92] tracking-[-0.045em]"
+              className="max-w-[16ch] break-words text-[clamp(2rem,4.5vw,3.25rem)] font-semibold leading-[1.08] tracking-[-0.03em]"
             >
               About
               <br />
@@ -82,20 +82,20 @@ export default function AboutPage() {
 
       <Section
         tone="red"
-        className="px-5 py-12 sm:px-8 sm:py-16 lg:px-10"
+        className="px-5 py-8 sm:px-8 sm:py-12 lg:px-10"
         aria-label="About Shadi Sutra"
       >
         <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-12 lg:gap-14">
           <div className="space-y-5 lg:col-span-6">
-            <p data-tone-text="large" className="max-w-3xl text-2xl font-semibold leading-relaxed">
+            <p data-tone-text="large" className="max-w-3xl text-base font-semibold leading-relaxed sm:text-lg">
               Shadi Sutra is an event management company for weddings, birthday
               parties and family functions.
             </p>
-            <p data-tone-text="large" className="max-w-3xl text-2xl font-semibold leading-relaxed">
+            <p data-tone-text="large" className="max-w-3xl text-base font-semibold leading-relaxed sm:text-lg">
               We take care of planning, decor, lighting, flowers, music and
               coordination.
             </p>
-            <p data-tone-text="large" className="max-w-3xl text-2xl font-semibold leading-relaxed">
+            <p data-tone-text="large" className="max-w-3xl text-base font-semibold leading-relaxed sm:text-lg">
               You can be fully present for the moments that matter.
             </p>
           </div>
@@ -127,7 +127,7 @@ export default function AboutPage() {
 
       <Section
         tone="white"
-        className="px-5 py-12 sm:px-8 sm:py-16 lg:px-10"
+        className="px-5 py-8 sm:px-8 sm:py-12 lg:px-10"
         aria-label="What we handle"
       >
         <div className="mx-auto grid max-w-7xl items-start gap-5 lg:grid-cols-12 lg:gap-8">
@@ -176,13 +176,13 @@ export default function AboutPage() {
 
       <Section
         tone="ink"
-        className="px-5 py-16 text-center sm:px-8 sm:py-24 lg:px-10"
+        className="px-5 py-10 text-center sm:px-8 sm:py-14 lg:px-10"
         aria-labelledby="about-contact-heading"
       >
         <div className="mx-auto max-w-4xl">
           <h2
             id="about-contact-heading"
-            className="text-[clamp(2rem,5vw,4rem)] font-semibold leading-tight tracking-[-0.04em]"
+            className="text-[clamp(1.5rem,3vw,2.25rem)] font-semibold leading-[1.18] tracking-[-0.025em]"
           >
             Let&apos;s plan your <span className="lime-highlight">celebration</span>
           </h2>

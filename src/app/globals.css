@@ -937,8 +937,9 @@ option:checked {
 
   .service-accordion,
   [data-reveal] {
-    transition: none;
-    animation: none;
+    transition: none !important;
+    transition-delay: 0ms !important;
+    animation: none !important;
   }
 
   .js [data-reveal] {
@@ -1297,10 +1298,9 @@ background-color: var(--warning);
   --fg: var(--ink);
   --fg-muted: var(--ink-muted);
   background: linear-gradient(
-    90deg,
+    180deg,
     #ECE5D3 0%,
-    #DFC983 50%,
-    #ECE5D3 100%
+    #E4DBC4 100%
   );
 }
 
@@ -1694,15 +1694,15 @@ background-color: var(--warning);
 
 .home-services-link {
   display: flex;
-  min-height: 5rem;
+  min-height: 4rem;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
   border-bottom: 1px solid rgb(22 18 14 / 40%);
-  padding: 1rem 1.25rem;
+  padding: 0.875rem 1.25rem;
   color: var(--ink);
   font-family: var(--font-heading);
-  font-size: clamp(1.75rem, 5vw, 3rem);
+  font-size: clamp(1.125rem, 2.5vw, 1.5rem);
   font-weight: 700;
   line-height: 1;
   text-decoration: none;
@@ -1784,11 +1784,11 @@ textarea {
   }
 
   .home-services-link {
-    min-height: 8rem;
+    min-height: 5.5rem;
     border-bottom: 0;
     border-right: 1px solid rgb(22 18 14 / 40%);
-    padding: 1.5rem 1.75rem;
-    font-size: clamp(2rem, 3vw, 3rem);
+    padding: 1.25rem 1.5rem;
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
   }
 
   .home-services-link:last-child {

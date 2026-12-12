@@ -21,13 +21,13 @@ export default async function ContactPage({
     <div className="page-shell">
       <Section
         tone="soft"
-        className="px-5 pb-10 pt-32 sm:px-8 sm:pb-12 lg:px-10"
+        className="px-5 pb-6 pt-24 sm:px-8 sm:pb-8 sm:pt-28 lg:px-10"
         aria-labelledby="contact-heading"
       >
         <div className="mx-auto max-w-7xl">
           <h1
             id="contact-heading"
-            className="max-w-[16ch] break-words text-[clamp(2.75rem,7vw,5.5rem)] font-semibold leading-[0.98] tracking-[-0.045em]"
+            className="max-w-[18ch] break-words text-[clamp(1.875rem,4vw,3rem)] font-semibold leading-[1.1] tracking-[-0.03em]"
           >
             Let&apos;s plan your <span className="lime-highlight">celebration</span>
           </h1>
@@ -39,7 +39,7 @@ export default async function ContactPage({
 
       <Section
         tone="red"
-        className="relative overflow-hidden px-5 py-12 sm:px-8 sm:py-16 lg:px-10"
+        className="relative overflow-hidden px-5 py-8 sm:px-8 sm:py-12 lg:px-10"
         aria-label="Contact details and enquiry form"
       >
         <div className="relative z-10 mx-auto grid max-w-7xl gap-10 lg:grid-cols-12 lg:gap-14">

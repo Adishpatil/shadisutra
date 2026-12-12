@@ -167,7 +167,7 @@ export function HomeExperience({
     <>
       <Section
         tone="ink"
-        className="home-hero relative isolate flex min-h-[100dvh] flex-col justify-between overflow-hidden text-bg"
+        className="home-hero relative isolate flex min-h-[72dvh] flex-col justify-between overflow-hidden text-bg sm:min-h-[78dvh]"
         aria-labelledby="home-heading"
       >
         {availableImages.hero ? (
@@ -211,18 +211,18 @@ export function HomeExperience({
           </svg>
         </div>
 
-        <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between px-5 pb-8 pt-28 sm:px-8 sm:pb-10 lg:px-10">
-          <div className="max-w-4xl py-10 sm:py-14">
+        <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between px-5 pb-6 pt-24 sm:px-8 sm:pb-8 sm:pt-28 lg:px-10">
+          <div className="max-w-4xl py-6 sm:py-8">
             <h1
               id="home-heading"
-              className="max-w-[16ch] break-words text-[clamp(2.75rem,9vw,7rem)] font-semibold leading-[0.94] tracking-[-0.045em] text-bg"
+              className="max-w-[18ch] break-words text-[clamp(2rem,4.5vw,3.5rem)] font-semibold leading-[1.06] tracking-[-0.03em] text-bg"
             >
               Weddings, birthday parties and{" "}
               <span className="font-display-serif font-normal italic">
                 family functions.
               </span>
             </h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-bg/90 sm:text-lg">
+            <p className="mt-4 max-w-xl text-sm leading-relaxed text-bg/90 sm:text-base">
               Share your date, venue and ideas, and we&apos;ll be in touch.
             </p>
           </div>
@@ -302,18 +302,22 @@ export function HomeExperience({
 
       <Section
         tone="white"
-        className="home-statement-section relative px-5 py-16 sm:px-8 sm:py-24 lg:px-10"
+        className="home-statement-section relative px-5 py-10 sm:px-8 sm:py-14 lg:px-10"
         aria-label="Planning approach"
       >
         <div className="mx-auto max-w-7xl lg:pr-44">
+          <span className="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-ink-muted">
+            Our Approach
+          </span>
           <p
-            className="max-w-5xl text-[clamp(2rem,5vw,4rem)] font-semibold leading-[1.08] tracking-[-0.035em]"
+            className="max-w-2xl text-[clamp(1.375rem,2.4vw,1.875rem)] font-semibold leading-[1.25] tracking-[-0.025em]"
             data-reveal="up"
           >
             We take care of planning,{" "}
             decor, lighting, flowers, music and coordination, so you can be fully
             present for the moments that matter.
           </p>
+          <div className="mt-4 h-0.5 w-12 bg-lime" aria-hidden="true" />
         </div>
       </Section>
 
@@ -328,11 +332,13 @@ export function HomeExperience({
             { href: "/services/weddings", label: "Weddings" },
             { href: "/services/birthdays", label: "Birthdays" },
             { href: "/services/functions", label: "Functions" },
-          ].map((service) => (
+          ].map((service, index) => (
             <Link
               key={service.href}
               href={service.href}
               className="home-services-link"
+              data-reveal="up"
+              style={{ transitionDelay: `${index * 80}ms` }}
             >
               {service.label}
               <svg
@@ -353,7 +359,7 @@ export function HomeExperience({
 
       <Section
         tone="soft"
-        className="home-intro-section overflow-hidden px-5 py-12 sm:px-8 sm:py-20 lg:px-10"
+        className="home-intro-section overflow-hidden px-5 py-10 sm:px-8 sm:py-14 lg:px-10"
         aria-label="Event planning services"
       >
         <div className="mx-auto grid max-w-7xl grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
@@ -398,18 +404,22 @@ export function HomeExperience({
 
       <Section
         tone="white"
-        className="home-events-section px-5 py-16 sm:px-8 sm:py-24 lg:px-10"
+        className="home-events-section px-5 py-10 sm:px-8 sm:py-14 lg:px-10"
         aria-labelledby="event-types-heading"
       >
           <div className="mx-auto max-w-7xl">
-            <div className="mb-8 max-w-3xl" data-reveal="up">
+            <div className="mb-5 max-w-3xl sm:mb-6" data-reveal="up">
+              <span className="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-ink-muted">
+                Celebrations
+              </span>
               <h2
                 id="event-types-heading"
-                className="text-[clamp(2rem,5vw,4rem)] font-semibold leading-tight tracking-[-0.04em]"
+                className="text-[clamp(1.5rem,3vw,2.25rem)] font-semibold leading-[1.18] tracking-[-0.025em]"
               >
                 Weddings, birthdays and{" "}
                 <span className="lime-highlight">functions.</span>
               </h2>
+              <div className="mt-3 h-0.5 w-12 bg-lime" aria-hidden="true" />
             </div>
             <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
               {events.map((event) => {
@@ -447,7 +457,7 @@ export function HomeExperience({
                           </div>
                         )}
                       </div>
-                      <span className="flex min-h-14 items-center justify-between gap-2 px-3.5 text-lg font-semibold text-ink sm:gap-4 sm:px-5 sm:text-2xl">
+                      <span className="flex min-h-12 items-center justify-between gap-2 px-3.5 text-base font-semibold text-ink sm:gap-4 sm:px-5 sm:text-lg">
                         {event.title}
                         <svg
                           aria-hidden="true"
@@ -472,17 +482,23 @@ export function HomeExperience({
       {visibleGalleryImages.length > 0 && (
         <Section
           tone="soft"
-          className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-10"
+          className="mx-auto max-w-7xl px-5 py-10 sm:px-8 sm:py-14 lg:px-10"
           aria-labelledby="recent-work-heading"
         >
-          <div className="mb-8 flex items-end justify-between gap-5">
-            <h2
-              id="recent-work-heading"
-              className="text-[clamp(2rem,5vw,4rem)] font-semibold leading-tight tracking-[-0.04em]"
-              data-reveal="up"
-            >
-              Our <span className="lime-highlight">Work</span>
-            </h2>
+          <div className="mb-5 flex items-end justify-between gap-5 sm:mb-6">
+            <div>
+              <span className="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-ink-muted">
+                Our Work
+              </span>
+              <h2
+                id="recent-work-heading"
+                className="text-[clamp(1.5rem,3vw,2.25rem)] font-semibold leading-[1.18] tracking-[-0.025em]"
+                data-reveal="up"
+              >
+                Our <span className="lime-highlight">Work</span>
+              </h2>
+              <div className="mt-3 h-0.5 w-12 bg-lime" aria-hidden="true" />
+            </div>
             <Link
               href="/gallery"
               className="inline-flex min-h-11 shrink-0 items-center text-base font-semibold text-ink underline decoration-ink/30 underline-offset-4 transition-colors hover:decoration-ink focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ink"
@@ -498,8 +514,8 @@ export function HomeExperience({
                 onClick={() => setActivePhoto(index)}
                 className="group relative block aspect-[4/5] min-w-0 overflow-hidden rounded-[24px] border border-border bg-border/50 text-left focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ink"
                 aria-label={`Open photo: ${image.alt}`}
-                data-reveal={index % 2 === 0 ? "left" : "right"}
-                data-delay={(index % 3) + 1}
+                data-reveal="up"
+                style={{ transitionDelay: `${index * 80}ms` }}
               >
                 <PlaceholderImage
                   src={image.src}
@@ -526,20 +542,25 @@ export function HomeExperience({
 
       <Section
         tone="red"
-        className="home-services-section px-5 py-16 sm:px-8 sm:py-24 lg:px-10"
+        className="home-services-section px-5 py-10 sm:px-8 sm:py-14 lg:px-10"
         aria-labelledby="services-heading"
       >
         <div className="mx-auto max-w-7xl">
-          <h2
-            id="services-heading"
-            className="mb-8 max-w-2xl text-[clamp(2rem,5vw,4rem)] font-semibold leading-tight tracking-[-0.04em] text-bg"
-            data-reveal="up"
-          >
-            What We{" "}
-            <span className="lime-highlight">
-              Handle
+          <div className="mb-5 sm:mb-6" data-reveal="up">
+            <span className="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-ink-muted">
+              Our Services
             </span>
-          </h2>
+            <h2
+              id="services-heading"
+              className="max-w-2xl text-[clamp(1.5rem,3vw,2.25rem)] font-semibold leading-[1.18] tracking-[-0.025em] text-bg"
+            >
+              What We{" "}
+              <span className="lime-highlight">
+                Handle
+              </span>
+            </h2>
+            <div className="mt-3 h-0.5 w-12 bg-lime" aria-hidden="true" />
+          </div>
           <div className="border-t border-ink">
             {services.map((service) => {
               const expanded = expandedServices.includes(service.title);
@@ -559,10 +580,10 @@ export function HomeExperience({
                       aria-expanded={expanded}
                       aria-controls={panelId}
                       onClick={() => toggleService(service.title)}
-                      className="flex min-h-16 w-full items-center justify-between gap-5 py-4 text-left text-xl font-bold text-bg focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ink sm:text-2xl"
+                      className="flex min-h-14 w-full items-center justify-between gap-5 py-3.5 text-left text-base font-semibold text-bg focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ink sm:text-lg"
                     >
                       {service.title}
-                      <span aria-hidden="true" className="text-2xl font-normal">
+                      <span aria-hidden="true" className="text-xl font-normal">
                         {expanded ? "−" : "+"}
                       </span>
                     </button>
@@ -588,7 +609,7 @@ export function HomeExperience({
 
       <Section
         tone="white"
-        className="home-about-section px-5 py-16 sm:px-8 sm:py-24 lg:px-10"
+        className="home-about-section px-5 py-10 sm:px-8 sm:py-14 lg:px-10"
         aria-labelledby="about-heading"
       >
         <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
@@ -615,13 +636,17 @@ export function HomeExperience({
             )}
           </div>
           <div data-reveal="right">
+            <span className="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-ink-muted">
+              Our Story
+            </span>
             <h2
               id="about-heading"
-              className="text-[clamp(2rem,5vw,4rem)] font-semibold leading-tight tracking-[-0.04em]"
+              className="text-[clamp(1.5rem,3vw,2.25rem)] font-semibold leading-[1.18] tracking-[-0.025em]"
             >
               About <span className="lime-highlight">Shadi Sutra</span>
             </h2>
-            <div className="mt-5 max-w-xl space-y-4 text-base leading-relaxed text-ink-muted sm:text-lg">
+            <div className="mt-3 h-0.5 w-12 bg-lime" aria-hidden="true" />
+            <div className="mt-5 max-w-xl space-y-3.5 text-sm leading-relaxed text-ink-muted sm:text-base">
               <p>
                 Shadi Sutra is an event management company for weddings, birthday
                 parties and family functions.
@@ -639,17 +664,23 @@ export function HomeExperience({
       <Section
         tone="ink"
         id="home-contact"
-        className="home-contact-section relative px-5 py-16 sm:px-8 sm:py-24 lg:px-10"
+        className="home-contact-section relative px-5 py-10 sm:px-8 sm:py-14 lg:px-10"
         aria-labelledby="contact-heading"
       >
         <div className="home-contact-art">{lineArt.heart}</div>
         <div className="relative z-10 mx-auto max-w-4xl lg:pr-32">
-          <h2
-            id="contact-heading"
-            className="mb-6 text-[clamp(2rem,5vw,4rem)] font-semibold leading-tight tracking-[-0.04em]"
-          >
-            Let&apos;s plan your celebration
-          </h2>
+          <div className="mb-6">
+            <span className="mb-2 block text-xs font-semibold uppercase tracking-[0.2em] text-bg/75">
+              Get In Touch
+            </span>
+            <h2
+              id="contact-heading"
+              className="text-[clamp(1.5rem,3vw,2.25rem)] font-semibold leading-[1.18] tracking-[-0.025em]"
+            >
+              Let&apos;s plan your celebration
+            </h2>
+            <div className="mt-3 h-0.5 w-12 bg-lime" aria-hidden="true" />
+          </div>
           <div className="mb-7 flex flex-wrap gap-3">
             {hasSiteValue(site.whatsapp) && (
               <a
